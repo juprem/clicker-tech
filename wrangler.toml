@@ -1,0 +1,5 @@
+name = "clicker-tech"
+pages_build_output_dir = "./dist"
+
+[vars]
+# Add any environment variables here

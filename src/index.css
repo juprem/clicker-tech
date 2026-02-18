@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  background-color: #0c0c0c;
+  color: #00ff41;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+/* Custom terminal-like scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0c0c0c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #003b00;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #008f11;
+}
+
+/* Antd override to match terminal theme */
+.ant-layout {
+  background: transparent !important;
+}
+
+.ant-card {
+  background: rgba(0, 59, 0, 0.1) !important;
+  border: 1px solid #003b00 !important;
+  color: #00ff41 !important;
+}
+
+.ant-typography {
+  color: #00ff41 !important;
+}
+
+.ant-btn-primary {
+  background: #008f11 !important;
+  border-color: #008f11 !important;
+}
+
+.ant-btn-primary:hover {
+  background: #00ff41 !important;
+  color: #0c0c0c !important;
+}
